@@ -7,9 +7,17 @@ import com.pedropathing.tuning.autotune.Inputs;
 import com.pedropathing.tuning.autotune.Procedure;
 import com.pedropathing.tuning.autotune.TuningOpMode;
 import com.qualcomm.hardware.gobilda.GoBildaPinpointDriver;
+<<<<<<< HEAD
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
 
 import java.util.*;
+=======
+
+import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
+
+import java.util.List;
+import java.util.OptionalDouble;
+>>>>>>> 30d115163769aced9b494afcf5ea4bc711f2795f
 
 public class PinpointTuner extends Procedure {
     enum PodType {

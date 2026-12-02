@@ -1,5 +1,11 @@
 package org.firstinspires.ftc.teamcode.pedro.procedures;
 
+<<<<<<< HEAD
+=======
+import static com.pedropathing.api.Paths.curve;
+import static com.pedropathing.api.Paths.line;
+
+>>>>>>> 30d115163769aced9b494afcf5ea4bc711f2795f
 import com.pedropathing.algorithm.Algorithm;
 import com.pedropathing.drivetrain.DrivePowers;
 import com.pedropathing.drivetrain.Drivetrain;
@@ -19,9 +25,12 @@ import com.qualcomm.robotcore.util.ElapsedTime;
 import java.util.function.Function;
 import java.util.function.Supplier;
 
+<<<<<<< HEAD
 import static com.pedropathing.api.Paths.curve;
 import static com.pedropathing.api.Paths.line;
 
+=======
+>>>>>>> 30d115163769aced9b494afcf5ea4bc711f2795f
 public class Tests extends Procedure {
     enum Test {
         @DisplayName("Hold Test")

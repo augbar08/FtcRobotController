@@ -1,7 +1,16 @@
 package org.firstinspires.ftc.teamcode.pedro.procedures;
 
+<<<<<<< HEAD
 import com.pedropathing.tuning.autotune.*;
 import com.pedropathing.tuning.autotune.Display.FourWheelBot.Wheel;
+=======
+import com.pedropathing.tuning.autotune.Display;
+import com.pedropathing.tuning.autotune.Display.FourWheelBot.Wheel;
+import com.pedropathing.tuning.autotune.DisplayName;
+import com.pedropathing.tuning.autotune.Inputs;
+import com.pedropathing.tuning.autotune.Procedure;
+import com.pedropathing.tuning.autotune.TuningOpMode;
+>>>>>>> 30d115163769aced9b494afcf5ea4bc711f2795f
 import com.qualcomm.robotcore.hardware.DcMotor;
 
 enum Direction {
